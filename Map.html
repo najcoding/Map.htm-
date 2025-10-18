@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<p>Multiply every element in the array by 100:</p>
+<p id="product_value"></p>
+<script>
+    var numbers = [28, 6, 19, 95];
+    function myFunction(num) {
+        return num * 100;
+    }
+    var newarray = numbers.map(myFunction);
+    document.getElementById("product_value").innerHTML = newarray;
+    function ascending() {
+    points.sort(function(a, b){return a - b});
+    document.getElementById("result").innerHTML = points;
+ }
+ function descending() {
+    points.sort(function(a, b){return b - a});
+    document.getElementById("result").innerHTML = points;
+ }
+</script>
+</body>
+</html>
